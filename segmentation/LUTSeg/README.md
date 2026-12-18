@@ -1,0 +1,1 @@
+LUTSeg source images and masks are not uploaded in this public repository yet. The original class schema and preparation summaries are in `../../metadata/tissue_class_schema.json` and `../../metadata/source_inventory.csv`. Verify source licence and attribution before transferring binary files.
