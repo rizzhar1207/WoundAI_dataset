@@ -1,0 +1,8 @@
+source,raw_images_accounted_for,exact_duplicate_images_removed,eligible_detection_images_after_dedup,excluded_unique_images,train_images,val_images,test_images,valid_boxes,images_with_multiple_boxes,notes
+LUTSeg,141,0,141,0,98,20,23,141,0,Original YOLO labels retained; two invalid source labels replaced by mask-derived boxes and flagged.
+WoundTissue,13,0,13,0,8,3,2,15,2,Boxes derived from valid foreground tissue IDs; non-commercial CC BY-NC-SA 4.0 restrictions apply.
+FUSeg,1010,25,962,23,674,144,144,1213,182,Boxes derived from binary wound masks; 23 unique empty-mask images excluded; 200 unlabelled official test images kept out of detection.
+Medetec,160,8,152,0,107,24,21,232,52,Boxes derived from binary wound masks; source patient IDs unavailable.
+LowerLimbFeet,2686,178,2508,0,1757,375,376,3426,722,Boxes derived from binary masks after filtering tiny connected components; patient IDs unavailable; licence must be verified.
+LowerLimbFeet_Normal,2757,0,2757,0,1932,413,412,0,0,Explicit normal-folder images used as negative samples with empty YOLO labels; patient IDs unavailable.
+FUSeg_unlabelled_test,200,0,0,200,0,0,0,0,0,200 official unlabelled FUSeg test images are preserved separately and excluded from supervised detection.
