@@ -1,1 +1,15 @@
-YOLO detection task with one class: `0 = wound`. Expected layout: `images/{train,val,test}` and `labels/{train,val,test}`. Every image must have a matching `.txt` label file. Explicit normal images use empty label files. See the repository root README and metadata validation reports. Binary data files are not yet uploaded; use the approved dataset transfer route and Git LFS if licence permits.
+# Detection
+
+One-class Ultralytics YOLO dataset: `0 = wound`.
+
+Expected layout:
+```text
+detection/
+├── images/{train,val,test}/
+├── labels/{train,val,test}/
+└── data.yaml
+```
+
+The image and label files are **not yet uploaded**. This repository currently contains configuration and preparation documentation only. After approved binary transfer, each image must have one matching YOLO label file. Explicitly labelled normal images use empty label files.
+
+See `../metadata/dataset_statistics.json` and `../validation/` for recorded counts and structural reports.
