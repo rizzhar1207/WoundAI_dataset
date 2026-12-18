@@ -1,0 +1,9 @@
+# WoundAI one-class wound detector
+# Adjust path to your local checkout.
+path: ./detection
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: wound
