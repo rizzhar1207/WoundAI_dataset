@@ -1,0 +1,1 @@
+FUSeg, Medetec and Lower Limb & Feet binary wound-area image/mask datasets are not uploaded in this public repository yet. Binary wound masks must not be treated as tissue labels. Check `../../metadata/licence_summary.md` before redistribution.
