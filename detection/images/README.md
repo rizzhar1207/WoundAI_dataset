@@ -1,0 +1,1 @@
+Place the prepared wound images in `train/`, `val/`, and `test/` subfolders. Binary image files have not been uploaded to this public repository. Confirm source redistribution permissions and use Git LFS or approved external dataset storage.
