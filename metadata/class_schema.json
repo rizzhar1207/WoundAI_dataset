@@ -1,0 +1,8 @@
+{
+  "task": "object_detection",
+  "format": "Ultralytics YOLO",
+  "classes": [{"id": 0, "name": "wound"}],
+  "coordinates": "normalized x_center y_center width height",
+  "negative_images": "Explicit normal-folder images have an empty label file.",
+  "ignore_rule": "No synthetic boxes are created for images without a valid wound annotation."
+}
