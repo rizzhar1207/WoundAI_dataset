@@ -1,0 +1,1 @@
+WoundTissue source images and masks are not uploaded in this public repository yet. Its source taxonomy must remain separate where annotation conventions differ. Supplied source materials specify CC BY-NC-SA 4.0; non-commercial/share-alike terms apply unless separate permission is obtained.
