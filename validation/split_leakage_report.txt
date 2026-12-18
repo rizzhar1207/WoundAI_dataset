@@ -1,0 +1,25 @@
+WoundAI split leakage report
+============================
+Split method:
+- 20-fold StratifiedGroupKFold, seed=42.
+- 14 folds assigned to train, 3 to validation, 3 to test.
+- Groups formed from exact SHA-256 duplicates, near-duplicate pHash pairs (Hamming distance <=5), crop-derivative candidates, and available LUTSeg patient groups.
+- All members of a group were assigned to one split.
+
+Detection images: 6533
+Unique groups: 6403
+Groups appearing in more than one split: 0
+LUTSeg patient groups available: 39
+LUTSeg patient groups crossing splits: 0
+
+Near-duplicate pHash pairs retained and grouped: 25
+Crop-derivative candidates retained and grouped: 4
+Exact duplicate images removed: 211 across 171 exact-image groups.
+
+Important limitation:
+Patient/case identifiers were available for LUTSeg (39 pseudonymized patients) only.
+Patient identifiers were not supplied for FUSeg, Medetec, WoundTissue, or Lower Limb & Feet.
+For those sources, only exact hashes and visual similarity/crop fingerprints could be used.
+Therefore, this is a best-effort visual-group leakage reduction, NOT a guarantee of patient-level independence for those sources.
+Manual review of crop-derivative candidates is recommended.
+Result: PASS for group-level split separation; residual patient leakage risk remains for sources without patient IDs.
