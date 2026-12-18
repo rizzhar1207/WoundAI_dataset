@@ -1,0 +1,1 @@
+Place one YOLO `.txt` file per detection image in matching `train/`, `val/`, and `test/` subfolders. Empty files represent explicit normal negative images. Binary/text label payloads are not uploaded yet.
