@@ -1,0 +1,6 @@
+source,images,labelled_masks,task,splits,doctor_alignment,limitations
+LUTSeg,141,141,multiclass_tissue_segmentation + original wound detection,111 train / 30 val,Wound-bed tissue classes,"No exudate, comprehensive infection, wound-edge or periwound annotations; patient-level split retained."
+WoundTissue,13,13,multiclass_tissue_segmentation,13 supplemental_unassigned,Wound-bed tissue classes; maceration class present but location not resolved,"Uploaded archive contains 13 pairs; source README describes a larger release. CC BY-NC-SA 4.0; non-commercial/share-alike restrictions."
+FUSeg,1210,1010,binary_wound_area_segmentation,810 train / 200 val / 200 test unlabelled,Wound outline only; no tissue subtype or doctor triangle signs,Challenge split retained; test images have no ground-truth masks.
+Medetec,160,160,binary_wound_area_segmentation,152 train / 8 test,Wound outline only; no tissue subtype or doctor triangle signs,Multiple augmented views may be related; retain source splits.
+LowerLimbFeet,5443,2686,binary_wound_area_segmentation + wound-presence negatives,2686 wound pairs + 2757 normal images; all unassigned,Wound outline only; normal folder labels used only for weak wound-presence negatives,"No patient-level split or full annotation documentation; original masks are lossy grayscale and thresholded; licence must be verified."
