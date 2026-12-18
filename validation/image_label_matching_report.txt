@@ -1,0 +1,12 @@
+WoundAI image-label matching report
+===================================
+Detection images checked: 6533
+Label files checked: 6533
+Images without label files: 0
+Orphan label files: 0
+Unreadable images: 0
+Empty label files: 2757
+  - These correspond to explicitly labelled normal-folder images from the Lower Limb & Feet Normal folder.
+Valid YOLO bounding boxes checked: 5027
+Matching/format errors: 0
+Result: PASS
