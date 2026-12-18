@@ -1,0 +1,14 @@
+WoundAI YOLO detection validation
+=================================
+Dataset root at preparation time: /mnt/data/WoundAI_Combined_Dataset
+Images: 6533
+Label files: 6533
+Boxes: 5027
+Empty label files: 2757
+Train/val/test: train=4576, val=979, test=978
+Groups checked: 6403
+Exact duplicate hashes across splits: 0
+Errors: 0
+Warnings: 0
+
+This report describes the locally prepared archive, not the current contents of this GitHub repository. The image and label binary payload has not been uploaded here.
