@@ -1,0 +1,47 @@
+WoundAI dataset preparation audit
+=================================
+Source archives inspected:
+- WoundAI_Combined_Clinical_Dataset.zip
+- wound-segmentation-master.zip
+- Lower Limb and Feet Wound Image Dataset for Medica(1).zip (nested Wound Image Dataset.zip inspected)
+
+Candidate pool:
+- LUTSeg: 141
+- WoundTissue: 13
+- FUSeg labelled images: 1,010
+- Medetec: 160
+- Lower Limb & Feet wound images: 2,686
+- Lower Limb & Feet explicit normal images: 2,757
+- Total detection candidates before deduplication: 6,767
+- FUSeg official unlabelled test images: 200 (excluded from supervised detection)
+
+Dedupe and annotation:
+- Exact SHA-256 duplicate groups: 171
+- Exact duplicate image copies removed: 211
+- Near-duplicate pHash pairs grouped: 25
+- Crop-derivative candidates grouped: 4
+- FUSeg unique empty-mask images excluded: 23
+- Two invalid original LUTSeg YOLO label files replaced with boxes derived from corresponding masks; originals are recorded in invalid_annotations.csv.
+- Tiny foreground fallback records flagged for manual review: 33.
+
+Final detection preparation:
+- Images: 6,533
+- Train: 4,576 (70.04%)
+- Validation: 979 (14.99%)
+- Test: 978 (14.97%)
+- Boxes: 5,027
+- Explicit negative images: 2,757
+- Images with multiple boxes: 958
+
+Split grouping:
+- LUTSeg: 39 pseudonymized patient groups used.
+- Other datasets: no patient/case identifiers supplied; exact/near-duplicate/crop similarity grouping only.
+- Groups crossing splits: 0.
+- This is not a guarantee of patient-level independence for sources without patient IDs.
+
+Structural validation report:
+- Images checked: 6,533
+- Matching labels: 6,533
+- Bounding boxes checked: 5,027
+- Structural errors: 0
+- Manual visual review remains necessary for 33 tiny-foreground fallback records and crop-derivative candidates.
