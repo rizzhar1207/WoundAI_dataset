@@ -1,0 +1,1 @@
+Project configuration files for reproducible dataset preparation and YOLO training belong here. Current detection class configuration is in `../detection/data.yaml`.
