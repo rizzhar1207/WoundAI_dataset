@@ -1,0 +1,19 @@
+doctor_region,doctor_criterion,available_class_or_label,source_coverage,interpretation,status
+Wound bed,Necrotic tissue,WoundAI IDs: 4,LUTSeg + WoundTissue,Direct annotated tissue class,Supported
+Wound bed,Slough,WoundAI IDs: 2,LUTSeg + WoundTissue,Direct annotated tissue class,Supported
+Wound bed,Granulation tissue,WoundAI IDs: 3,LUTSeg + WoundTissue,Direct annotated tissue class,Supported
+Wound bed,Epithelialising tissue,WoundAI IDs: 1,LUTSeg,Direct annotated tissue class,Supported
+Wound bed,Other tissue,WoundAI IDs: 5,LUTSeg,"Other tissue, not a specific doctor category",Partial / keep separate
+Wound bed,Exudate level and type,No label,None,Binary wound masks do not encode exudate,Missing; clinician annotation needed
+Wound bed,Infection signs,No complete image label,None,Requires symptom and clinical assessment inputs,Missing; clinician annotation needed
+Wound edge,Maceration,WoundAI ID 6,WoundTissue,Class exists but anatomical location is not identified,Partial; location annotation needed
+Wound edge,Dehydration,No label,None,Cannot infer from binary wound outline,Missing
+Wound edge,Undermining,No label,None,Requires clinical assessment / suitable imaging,Missing
+Wound edge,Rolled edges,No label,None,Requires specific edge annotation,Missing
+Periwound skin,Maceration,WoundAI ID 6,WoundTissue,Class exists but anatomical location is not identified,Partial; location annotation needed
+Periwound skin,Excoriation,No label,None,No source-specific annotation,Missing
+Periwound skin,Dry skin,No label,None,No source-specific annotation,Missing
+Periwound skin,Hyperkeratosis,No label,None,No source-specific annotation,Missing
+Periwound skin,Callus,No label,None,No source-specific annotation,Missing
+Periwound skin,Eczema,No label,None,No source-specific annotation,Missing
+Overall status,Recovering / Non-recovering,No reliable label,None,Requires serial wound measurements and clinician-confirmed outcome,Missing; longitudinal data needed
