@@ -1,0 +1,31 @@
+WoundAI annotation validation report
+=====================================
+YOLO class definition: 0 = wound
+Detection images included: 6533
+Images with at least one box: 3776
+Explicit normal negative images: 2757
+Total valid bounding boxes: 5027
+Images with more than one box: 958
+Average boxes per all images: 0.7695
+Average boxes per positive image: 1.3313
+
+Mask-derived annotation rules:
+- Binary wound masks: foreground components converted to separate boxes.
+- Multiclass tissue masks: valid foreground tissue IDs 1-8 converted to wound-region boxes; background and ignore pixels excluded.
+- Connected components smaller than 0.05% of image area are ignored; if all components are smaller but a non-empty mask exists, the largest component is retained and flagged for visual review.
+- Exact duplicate images: available boxes from duplicate annotations are merged; one image is retained.
+- Empty FUSeg masks are not assumed to be normal images.
+
+Issues:
+- Unique images excluded due to empty masks: 23.
+- Original LUTSeg YOLO labels found invalid: 2; boxes regenerated from corresponding tissue masks and flagged.
+- Tiny-foreground fallback annotations flagged for visual review: 33 source records.
+- FUSeg official unlabelled test images excluded from supervised detection: 200.
+
+Validation:
+- All 5,027 generated/retained boxes have class ID 0.
+- All coordinates are finite and normalized within [0,1].
+- All box widths/heights are positive.
+- No out-of-bounds boxes were found.
+- All 6,533 images have exactly one matching label file.
+Result: PASS for structural validation; visual review of flagged annotations remains necessary.
