@@ -1,0 +1,58 @@
+{
+  "project": "WoundAI",
+  "task": "single-class YOLO wound detection",
+  "class": {"0": "wound"},
+  "total_detection_images": 6533,
+  "train_images": 4576,
+  "val_images": 979,
+  "test_images": 978,
+  "split_percentages": {"train": 70.04, "val": 14.99, "test": 14.97},
+  "positive_images": 3776,
+  "explicit_normal_negative_images": 2757,
+  "valid_bounding_boxes": 5027,
+  "average_boxes_per_image": 0.7695,
+  "average_boxes_per_positive_image": 1.3313,
+  "images_with_multiple_boxes": 958,
+  "exact_duplicate_images_removed": 211,
+  "exact_duplicate_groups": 171,
+  "near_duplicate_pairs_grouped": 25,
+  "crop_derivative_candidates_grouped": 4,
+  "unique_images_excluded_for_empty_masks": 23,
+  "invalid_original_yolo_labels_replaced_from_masks": 2,
+  "tiny_foreground_annotations_flagged": 33,
+  "fuseg_official_unlabelled_test_images_excluded": 200,
+  "group_count": 6403,
+  "groups_crossing_splits": 0,
+  "lutseg_patient_groups": 39,
+  "lutseg_patient_groups_crossing_splits": 0,
+  "patient_id_availability": {
+    "LUTSeg": "available (39 pseudonymized patients)",
+    "FUSeg": "not provided in uploaded archive",
+    "Medetec": "not provided in uploaded archive",
+    "WoundTissue": "not provided in uploaded archive",
+    "LowerLimbFeet": "not provided in uploaded archive"
+  },
+  "validation_errors": 0,
+  "validation_status": "PASS structural checks; manual visual review still required for flagged annotations",
+  "source_image_counts_after_dedup": {
+    "LUTSeg": 141,
+    "WoundTissue": 13,
+    "FUSeg": 962,
+    "Medetec": 152,
+    "LowerLimbFeet": 2508,
+    "LowerLimbFeet_Normal": 2757
+  },
+  "source_split_counts": {
+    "FUSeg": {"train": 674, "val": 144, "test": 144},
+    "LUTSeg": {"train": 98, "val": 20, "test": 23},
+    "LowerLimbFeet": {"train": 1757, "val": 375, "test": 376},
+    "LowerLimbFeet_Normal": {"train": 1932, "val": 413, "test": 412},
+    "Medetec": {"train": 107, "val": 24, "test": 21},
+    "WoundTissue": {"train": 8, "val": 3, "test": 2}
+  },
+  "raw_source_image_records_accounted_for": 6967,
+  "source_image_records_excluded_or_held_out": {
+    "empty_mask_unique_images": 23,
+    "FUSeg_unlabelled_test_images": 200
+  }
+}
