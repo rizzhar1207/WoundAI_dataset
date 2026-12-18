@@ -1,0 +1,22 @@
+{
+  "name": "WoundAI harmonized research tissue mask schema",
+  "mask_format": "single-channel uint8 PNG; do not RGB-convert; resize masks only with nearest-neighbour interpolation",
+  "ignore_index": 255,
+  "classes": [
+    {"id": 0, "name": "background", "sources": ["LUTSeg", "WoundTissue"]},
+    {"id": 1, "name": "epithelial_tissue", "sources": ["LUTSeg"]},
+    {"id": 2, "name": "slough", "sources": ["LUTSeg", "WoundTissue"]},
+    {"id": 3, "name": "granulation_tissue", "sources": ["LUTSeg", "WoundTissue"]},
+    {"id": 4, "name": "necrotic_tissue", "sources": ["LUTSeg", "WoundTissue"]},
+    {"id": 5, "name": "other_tissue", "sources": ["LUTSeg"]},
+    {"id": 6, "name": "maceration", "sources": ["WoundTissue"]},
+    {"id": 7, "name": "tendon", "sources": ["WoundTissue"]},
+    {"id": 8, "name": "bone", "sources": ["WoundTissue"]},
+    {"id": 255, "name": "ignore_unlabelled_or_void", "sources": ["both"]}
+  ],
+  "mapping_notes": [
+    "This is a union label space for research experiments, not a clinically validated ontology.",
+    "A class absent from a source is not treated as a negative label; source-specific unknown pixels remain 255 where applicable.",
+    "Do not infer healing status, infection, exudate, wound edge, or periwound condition from these tissue masks."
+  ]
+}
